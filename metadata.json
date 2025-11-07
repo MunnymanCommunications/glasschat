@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Liquid Chat",
+  "description": "A modern AI chat application with a liquid glass UI, featuring a Quick Answer mode with search grounding for accuracy and a Deep Dive mode for complex queries.",
+  "requestFramePermissions": []
+}
